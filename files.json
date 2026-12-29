@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "title": "Project meeting",
+    "description": "This is a note describing the minutes of meeting",
+    "tags": [
+      "work",
+      "meeting"
+    ],
+    "isPinned": false,
+    "isArchived": false
+  }
+]
